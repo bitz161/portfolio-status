@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bitz Garcia — Portfolio (status)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Inter:wght@400;500;600&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: #231f1a;
+    color: #f0ead9;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  main { max-width: 480px; text-align: center; }
+  .kicker {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em;
+    color: #e2793d; margin-bottom: 22px;
+  }
+  .kicker::before, .kicker::after { content: ""; width: 20px; height: 2px; background: #e2793d; }
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 900; font-size: 40px;
+    line-height: 1.1; letter-spacing: -0.01em; margin-bottom: 20px; color: #f9f5ea;
+  }
+  p { font-size: 16px; line-height: 1.7; color: #c9c0aa; margin-bottom: 8px; }
+  .links {
+    margin-top: 32px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;
+  }
+  .links a {
+    border: 2px solid #f0ead9; color: #f0ead9; text-decoration: none;
+    padding: 10px 20px; font-size: 13px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.04em; transition: color 0.15s, border-color 0.15s;
+  }
+  .links a:hover { color: #e2793d; border-color: #e2793d; }
+  .note { margin-top: 40px; font-size: 12px; color: #6f6858; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Status</div>
+  <h1>Portfolio is temporarily offline</h1>
+  <p>This site runs on a home-hosted server, so it occasionally goes down for
+    maintenance, updates, or the odd power blip.</p>
+  <p>It'll be back shortly — in the meantime, here's how to reach me directly.</p>
+  <div class="links">
+    <a href="mailto:bitzgarcia1996@gmail.com">Email</a>
+    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  </div>
+  <p class="note">This status page is hosted separately from the main site so it stays up regardless.</p>
+</main>
+</body>
+</html>
