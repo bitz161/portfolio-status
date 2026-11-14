@@ -31,6 +31,17 @@
     font: 500 clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem) / 1.6 "Cabinet Grotesk", system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
+  /* the same engraved ground as the main site: a swirl tile masking a flat ink fill */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: color-mix(in srgb, var(--ink) 10%, var(--surface));
+    opacity: 0.32;
+    -webkit-mask: url("swirl.svg") 0 0 / 440px 440px repeat;
+    mask: url("swirl.svg") 0 0 / 440px 440px repeat;
+  }
   header, main, footer { padding-inline: var(--m); }
   header { padding-block: 20px; }
   main { align-self: center; padding-block: 48px; }
