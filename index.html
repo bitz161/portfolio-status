@@ -3,57 +3,81 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Bitz Garcia — Portfolio (status)</title>
+<meta name="theme-color" content="#0d1c42" />
+<title>Josue Garcia · Portfolio status</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Inter:wght@400;500;600&display=swap');
+  /* Same palette and typeface as the main site; self-contained so it stays up alone. */
+  @font-face {
+    font-family: "Cabinet Grotesk";
+    src: url("CabinetGrotesk-Variable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+  }
+  :root {
+    --bg: #0d1c42;
+    --surface: #22396f;
+    --well: #010736;
+    --ink: #fcf1d0;
+    --muted: #b9bfd0;
+    --m: clamp(16px, 2vw, 28px);
+  }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { height: 100%; }
   body {
-    background: #231f1a;
-    color: #f0ead9;
-    font-family: 'Inter', sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 24px;
+    min-height: 100svh;
+    display: grid;
+    grid-template-rows: auto 1fr auto auto;
+    background: var(--bg);
+    color: var(--ink);
+    font: 500 clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem) / 1.6 "Cabinet Grotesk", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
   }
-  main { max-width: 480px; text-align: center; }
-  .kicker {
-    display: inline-flex; align-items: center; gap: 10px;
-    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em;
-    color: #e2793d; margin-bottom: 22px;
-  }
-  .kicker::before, .kicker::after { content: ""; width: 20px; height: 2px; background: #e2793d; }
+  header, main, footer { padding-inline: var(--m); }
+  header { padding-block: 20px; }
+  main { align-self: center; padding-block: 48px; }
   h1 {
-    font-family: 'Fraunces', serif; font-weight: 900; font-size: 40px;
-    line-height: 1.1; letter-spacing: -0.01em; margin-bottom: 20px; color: #f9f5ea;
+    font-size: clamp(2.75rem, 9vw, 8rem);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+    animation: rise 700ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
   }
-  p { font-size: 16px; line-height: 1.7; color: #c9c0aa; margin-bottom: 8px; }
-  .links {
-    margin-top: 32px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;
+  main p {
+    max-width: 46ch;
+    margin-top: 28px;
+    font-size: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
+    line-height: 1.35;
+    animation: rise 700ms 120ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
   }
-  .links a {
-    border: 2px solid #f0ead9; color: #f0ead9; text-decoration: none;
-    padding: 10px 20px; font-size: 13px; font-weight: 700; text-transform: uppercase;
-    letter-spacing: 0.04em; transition: color 0.15s, border-color 0.15s;
+  nav a {
+    display: block;
+    padding: 0.35em var(--m);
+    color: inherit;
+    text-decoration: none;
+    font-size: clamp(1.75rem, 4.4vw, 3.75rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    transition: padding-left 240ms cubic-bezier(0.2, 0.8, 0.2, 1), background-color 150ms;
   }
-  .links a:hover { color: #e2793d; border-color: #e2793d; }
-  .note { margin-top: 40px; font-size: 12px; color: #6f6858; }
+  nav a:nth-child(odd) { background: var(--surface); }
+  nav a:hover, nav a:focus-visible { padding-left: calc(var(--m) + 16px); background: var(--ink); color: var(--bg); outline: none; }
+  footer { padding-block: 20px; background: var(--well); color: var(--muted); font-size: 0.875rem; }
+  @keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
+<header>Josue Garcia</header>
 <main>
-  <div class="kicker">Status</div>
-  <h1>Portfolio is temporarily offline</h1>
-  <p>This site runs on a home-hosted server, so it occasionally goes down for
-    maintenance, updates, or the odd power blip.</p>
-  <p>It'll be back shortly — in the meantime, here's how to reach me directly.</p>
-  <div class="links">
-    <a href="mailto:bitzgarcia1996@gmail.com">Email</a>
-    <a href="https://github.com/bitz161" target="_blank" rel="noopener noreferrer">GitHub</a>
-    <a href="https://www.linkedin.com/in/josue-garcia-47597b180" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-  </div>
-  <p class="note">This status page is hosted separately from the main site so it stays up regardless.</p>
+  <h1>Offline for a moment</h1>
+  <p>My portfolio runs on a server in my home, so it goes down now and then for
+    maintenance, updates or a power cut. It will be back shortly. Until then,
+    reach me here.</p>
 </main>
+<nav aria-label="Contact">
+  <a href="mailto:josuegarciaii@yahoo.com">Email</a>
+  <a href="https://www.linkedin.com/in/josue-garcia-47597b180" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <a href="https://github.com/bitz161" target="_blank" rel="noopener noreferrer">GitHub</a>
+</nav>
+<footer>This page is hosted separately from the main site, so it stays up when the server is down.</footer>
 </body>
 </html>
